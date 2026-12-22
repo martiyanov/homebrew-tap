@@ -1,28 +1,28 @@
 class Lmon < Formula
   desc "Minimal terminal monitor: ping, load average, memory, CPU temperature"
   homepage "https://github.com/martiyanov/lmon"
-  version "1.57.1"
+  version "1.57.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/martiyanov/lmon/releases/download/v1.57.1/lmon_darwin_amd64.tar.gz"
-      sha256 "15d990e2d79ff148daff71e5b0cbc7d0b20a6df0bf9a229c35fe151aff00828e"
+      url "https://github.com/martiyanov/lmon/releases/download/v1.57.2/lmon_darwin_amd64.tar.gz"
+      sha256 "a98e94a2ec3778e59128fae21c76ab1ecd71dc28c2b17370c08c74ea1b612040"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/martiyanov/lmon/releases/download/v1.57.1/lmon_darwin_arm64.tar.gz"
-      sha256 "1be6f81a0146804df4925730d6dded37f9e93cff5740bf75d1f81cc4fe1e83eb"
+      url "https://github.com/martiyanov/lmon/releases/download/v1.57.2/lmon_darwin_arm64.tar.gz"
+      sha256 "7cd92e729b047ce4c7c2683f5ce0ef8f836f7dbe07e855d1090db6979ff27d8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/martiyanov/lmon/releases/download/v1.57.1/lmon_linux_amd64.tar.gz"
-      sha256 "73e030f69a2156634ae573bfd870c8017432b18420bf094b652bc928b485d470"
+      url "https://github.com/martiyanov/lmon/releases/download/v1.57.2/lmon_linux_amd64.tar.gz"
+      sha256 "90aa18c613a5eaae639eed290eafcf9ed937049b16cabd288dbc06c372722e2f"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/martiyanov/lmon/releases/download/v1.57.1/lmon_linux_arm64.tar.gz"
-      sha256 "68b7bacf61f20783cda6457ddbbd193cac23b76ecba33e9843c603efbae1e29f"
+      url "https://github.com/martiyanov/lmon/releases/download/v1.57.2/lmon_linux_arm64.tar.gz"
+      sha256 "c9f9bff1e9157663de98abf12830e7fee5fb489ca11daf560e0897824c8eea99"
     end
   end
 
